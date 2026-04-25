@@ -10,6 +10,8 @@ Files Needed
 * Flashing tool: QMK Toolbox
 * A USB cable that supports data transfer
 
+We also provide a Google Drive download link.:     https://drive.google.com/drive/folders/1iBYUZtdEzyd0pXuDr8JrQeTj0N_6wlfc?usp=drive_link
+
 Do not mix up the files. via.json is only used for importing the keyboard layout in VIA. The .bin files are firmware files that can be flashed to the keyboard.
 
  ## **1. Import the JSON File in VIA**
