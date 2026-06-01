@@ -87,3 +87,14 @@ You can switch between VIA and Vial. VIA firmware and Vial firmware can be flash
 * Vial cannot find the keyboard: make sure xtia_making40_vial.bin has been flashed.
 * QMK Toolbox does not show a device connected message: repeat the hold ESC and plug in USB step, or try another USB data cable.
 * Flashing fails: do not repeatedly flash random files. Enter Boot mode again and confirm that the selected firmware file is correct.
+
+* If you fail to enter DFU mode, first short the pins in the box shown in the figure, then connect the USB cable.
+
+<img width="1063" height="803" alt="image" src="https://github.com/user-attachments/assets/19b4fd39-1c6c-4eb7-a8dc-d12090b7a23b" />
+
+
+
+
+
+
+
